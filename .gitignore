@@ -80,3 +80,6 @@ persisted_queries.json
 .eslintcache
 
 .vercel
+# Ignore local environment files
+.env
+.env.local
